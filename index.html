@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrainSphere: makers of Next Car Dashboard</title>
+<meta name="description" content="BrainSphere is an independent app studio. We make Next Car Dashboard, the App Store app that turns an iPad or iPhone into a dashboard for cars with no built-in screen.">
+<link rel="canonical" href="https://www.brainsphere.in/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BrainSphere: makers of Next Car Dashboard">
+<meta property="og:description" content="An independent app studio. We make Next Car Dashboard: navigation, music, live speed, trips and a dashcam on the iPad or iPhone you already own.">
+<meta property="og:image" content="https://www.brainsphere.in/img/navigation.jpg">
+<meta property="og:url" content="https://www.brainsphere.in/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6444376684">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "BrainSphere",
+  "url": "https://www.brainsphere.in/",
+  "email": "support@brainsphere.in",
+  "sameAs": ["https://x.com/sachineleven", "https://www.instagram.com/nextcardashboard/", "https://www.youtube.com/@nextcardashboardapp"],
+  "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "MobileApplication", "name": "Next Car Dashboard", "operatingSystem": "iPadOS 15.2 or later, iOS 15.2 or later", "applicationCategory": "TravelApplication", "url": "https://sachineleven.github.io/next-car-dashboard/", "downloadUrl": "https://apps.apple.com/app/next-car-dashboard/id6444376684"}}
+}
+</script>
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --ink: #0d1117; --muted: #57606a; --line: #e3e6ea;
+  --accent: #2f6bff; --accent-ink: #ffffff; --chip: #eef2ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b0d12; --surface: #141821; --ink: #f2f4f8; --muted: #9aa4b2; --line: #232a36; --accent: #5b8cff; --chip: #1a2236; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); }
+.dot { width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #8fb0ff, var(--accent) 60%, #1b3fa8); box-shadow: 0 0 0 4px var(--chip); }
+nav a { color: var(--muted); margin-left: 22px; font-weight: 500; font-size: 15px; }
+.hero { padding: 56px 0 24px; }
+.hero h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.05; letter-spacing: -0.035em; margin: 0 0 18px; max-width: 14ch; }
+.hero p { font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); max-width: 52ch; margin: 0; }
+.app { margin: 48px 0 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
+.app-head { display: flex; gap: 18px; align-items: center; padding: 28px 28px 8px; flex-wrap: wrap; }
+.app-head img { width: 72px; height: 72px; border-radius: 17px; }
+.app-head h2 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+.app-head .sub { color: var(--muted); margin: 2px 0 0; }
+.app-body { padding: 8px 28px 28px; }
+.app-body p { max-width: 62ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; padding: 0; list-style: none; }
+.chips li { background: var(--chip); border-radius: 999px; padding: 6px 12px; font-size: 14px; font-weight: 500; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 600; font-size: 15px; }
+.btn.primary { background: var(--ink); color: var(--bg); }
+.btn.ghost { border: 1px solid var(--line); color: var(--ink); }
+.btn:hover { text-decoration: none; opacity: .9; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 28px 28px; }
+.shots img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 40px 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.card h3 { margin: 0 0 6px; font-size: 17px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.contact { margin: 40px 0 56px; }
+.contact h2 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 8px; }
+.contact p { color: var(--muted); margin: 4px 0; }
+footer { border-top: 1px solid var(--line); padding: 22px 0 40px; color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 760px) {
+  nav { display: none; }
+  .shots { grid-template-columns: 1fr 1fr; }
+  .shots img:nth-child(3) { display: none; }
+  .grid { grid-template-columns: 1fr; }
+  .app-head, .app-body { padding-left: 18px; padding-right: 18px; }
+  .shots { padding: 0 18px 18px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span>BrainSphere</a>
+    <nav><a href="#apps">Apps</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Software that makes older cars feel new.</h1>
+    <p>BrainSphere is an independent app studio. We build Next Car Dashboard for the millions of cars on the road that never got a screen, using the iPad or iPhone people already own.</p>
+  </section>
+
+  <section class="app" id="apps" aria-labelledby="next-title">
+    <div class="app-head">
+      <img src="img/icon.png" alt="Next Car Dashboard app icon" width="72" height="72">
+      <div>
+        <h2 id="next-title">Next Car Dashboard</h2>
+        <p class="sub">For iPad and iPhone · iPadOS / iOS 15.2 or later</p>
+      </div>
+    </div>
+    <div class="app-body">
+      <p>Mount an iPad or iPhone on the dash and Next turns it into a full car screen: turn-by-turn navigation, Apple Music and Spotify controls, a big GPS speedometer, automatic trip logs with charts, custom dashboards and a dashcam. Sound goes to the car over Bluetooth or AUX. No jailbreak and no extra hardware.</p>
+      <ul class="chips">
+        <li>Navigation</li><li>Music</li><li>Live speed and speed limits</li><li>Trip computer</li><li>Custom dashboards</li><li>Dashcam</li><li>Works on Wi-Fi iPads with Next Companion</li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="https://apps.apple.com/app/next-car-dashboard/id6444376684">Download on the App Store</a>
+        <a class="btn ghost" href="https://sachineleven.github.io/next-car-dashboard/">Learn more about Next</a>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="img/navigation.jpg" alt="Next Car Dashboard showing turn-by-turn navigation and live speed on an iPad" loading="lazy" width="1600" height="1200">
+      <img src="img/custom-dashboards.jpg" alt="A custom Next dashboard with speed, compass and music widgets" loading="lazy" width="1600" height="1200">
+      <img src="img/ultra.jpg" alt="Next Ultra dashboard layout" loading="lazy" width="1600" height="1200">
+    </div>
+  </section>
+
+  <section class="grid" aria-label="How we work">
+    <div class="card"><h3>Built for real drives</h3><p>Big type, high contrast and one-tap controls, designed to be read at a glance.</p></div>
+    <div class="card"><h3>Your device, no adapters</h3><p>An App Store app on hardware you already have. Nothing to install in the car.</p></div>
+    <div class="card"><h3>Pay once if you like</h3><p>Next is a free download with an optional one-time Lifetime unlock. No forced subscription.</p></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get in touch</h2>
+    <p>Support and partnerships: <a href="mailto:support@brainsphere.in">support@brainsphere.in</a></p>
+    <p>X: <a href="https://x.com/sachineleven">@sachineleven</a> · Instagram: <a href="https://www.instagram.com/nextcardashboard/">@nextcardashboard</a> · YouTube: <a href="https://www.youtube.com/@nextcardashboardapp">@nextcardashboardapp</a></p>
+  </section>
+
+  <footer>
+    <span>© 2026 BrainSphere</span>
+    <span><a href="https://thisisnext.notion.site/Next-Privacy-Policy-4f8a0f6d4d054e67bed6077890b04886">Privacy</a></span>
+  </footer>
+</div>
+</body>
+</html>
